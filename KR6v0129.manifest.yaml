@@ -1,0 +1,55 @@
+canonical_identifier: bkk:krp/KR6v0129/v1
+canonical_location: https://kanripo.org/bkk/KR6v0129/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 關於宮內廳書陵部所藏福州版大藏經中的混合冊與印章
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW12/ZW12n0102.xml
+    old_id: ZW12n0102
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0129_001.yaml, hash: 'sha256:b2ee1b655a5b8b16164d54aec3b103c505875ec19f5f89c129fe5f6dd3fb2b00'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0129_001.markers.yaml, hash: 'sha256:32bb2d25b69139bcc077e687dc44b57a079075f26752e3de1033e69596de677e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0129_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 2290
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0129_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0129_ZW_001-mulu-2
+    span:
+    - body
+    - 627
+    - 627
+  label: 二
+  type: mulu
+  level: 1
+hash: sha256:65e1fdfa46f543b99f30cd72f3cebfd1b2c2b36e3f5cc51eb0ea5f33589a11b8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW
